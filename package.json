@@ -191,6 +191,11 @@
 				"category": "LeetCode"
 			},
 			{
+				"command": "leetcode-practice.copySession",
+				"title": "LeetCode: Copy Session Cookie",
+				"category": "LeetCode"
+			},
+			{
 				"command": "leetcode-practice.refreshProblems",
 				"title": "LeetCode: Refresh Problems"
 			},
