@@ -527,6 +527,8 @@ function activate(context, hooks) {
     configSection: SECTION,
     commandPrefix: PREFIX,
     label: LABEL,
+    shortPrefix: "LC ",
+    startButtonText: "$(target) LC Session",
     timer: false,
     priority: 40,
     countHint: "Problems you mark as solved, or get accepted from here, count towards it."
