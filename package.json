@@ -15,6 +15,7 @@
 	],
 	"icon": "icons/icon.png",
 	"activationEvents": [
+		"onStartupFinished",
 		"onUri",
 		"onWebviewPanel:leetcodeProblem",
 		"workspaceContains:**/.leetcode"
@@ -627,7 +628,7 @@
 				{
 					"id": "leetcode-practice-container",
 					"title": "LeetCode Practice",
-					"icon": "./icons/icon-mono.svg"
+					"icon": "icons/icon-mono.svg"
 				}
 			]
 		},
