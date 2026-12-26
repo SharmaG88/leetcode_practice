@@ -689,6 +689,12 @@
 				"key": "ctrl+k ctrl+l",
 				"mac": "cmd+k cmd+l",
 				"when": "leetcodePractice.hasMarker && editorTextFocus"
+			},
+			{
+				"command": "leetcode-practice.openInBrowser",
+				"key": "ctrl+alt+l",
+				"mac": "cmd+alt+l",
+				"when": "editorTextFocus && leetcodePractice.isSolutionFile && !gfgPractice.hasActiveProblem && !tufStriver.hasActiveProblem"
 			}
 		],
 		"viewsWelcome": [
